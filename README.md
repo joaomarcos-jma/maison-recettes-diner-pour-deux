@@ -16,10 +16,17 @@ backend; a compra acontece no checkout da Kiwify.
 
 ## Onde mexer
 
-- Texto, preço e link do checkout: `lib/content/pt-br.ts`
+- Texto, preço e link do checkout: `lib/content/pt-br.ts` (português, em `/`)
+  e `lib/content/en.ts` (inglês, em `/en`)
 - Marca, domínio e e-mail de suporte: `lib/site.ts`
 - Cores e fontes: `app/globals.css` e `app/fonts.ts`
 - Seções da página: `components/landing-page.tsx`
+
+## Idiomas
+
+`/` é sempre português e `/en` é sempre inglês; a página não detecta idioma
+nem tem link de troca. O anúncio em inglês aponta para `/en`, que fica fora
+dos buscadores (`robots` no layout de `app/(en)/en/`).
 
 ## Pixel da Meta
 

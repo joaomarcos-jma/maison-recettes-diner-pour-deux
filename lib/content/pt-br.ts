@@ -251,6 +251,10 @@ export const ptBR = {
         a: 'Cada receita lista os alergênicos principais, como glúten, leite, ovos e crustáceos. Confira antes de cozinhar.',
       },
       {
+        q: 'Posso pedir reembolso?',
+        a: 'Sim. A compra é feita pela Kiwify, que aceita pedido de reembolso em até 7 dias corridos depois da compra. Você pode pedir pelo nosso e-mail de suporte ou direto em reembolso.kiwify.com.br.',
+      },
+      {
         q: 'Posso ler no celular?',
         a: 'Sim, o PDF abre em qualquer aparelho.',
       },

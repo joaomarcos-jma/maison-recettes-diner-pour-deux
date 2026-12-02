@@ -50,10 +50,18 @@ for (const file of dishes) {
   await variants(file, file.replace('.png', ''), DISH_WIDTHS);
 }
 
-// Imagem de compartilhamento (Open Graph), uma por idioma quando houver.
+// Imagens de compartilhamento (Open Graph), uma por idioma.
 await sharp(path.join(source, 'Capa Ebook.png'))
   .resize({ width: 1200, height: 630, fit: 'cover' })
   .jpeg({ quality: 80, mozjpeg: true })
   .toFile(path.join(out, 'og-pt.jpg'));
+
+// A capa pronta só existe em português; a imagem em inglês é a foto da mesa,
+// sem texto, cortada na faixa das taças e da vela.
+await sharp(path.join(source, '00-capa.png'))
+  .resize({ width: 1200 })
+  .extract({ left: 0, top: 160, width: 1200, height: 630 })
+  .jpeg({ quality: 80, mozjpeg: true })
+  .toFile(path.join(out, 'og-en.jpg'));
 
 console.log(`Imagens gravadas em ${out}`);
