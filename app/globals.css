@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+/**
+ * Identidade do ebook: verde-escuro, dourado e creme. As três fontes chegam
+ * por `next/font` (ver `app/fonts.ts`), que expõe as variáveis `--font-*`.
+ */
+@theme inline {
+  --color-forest: #10241d;
+  --color-forest-deep: #0b1a15;
+  --color-forest-soft: #17332a;
+  --color-gold: #c9a45c;
+  --color-gold-soft: #dcc089;
+  --color-cream: #f1e9da;
+  --color-ink: #1b2a23;
+
+  --font-script: var(--font-pinyon), cursive;
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-forest);
+  color: var(--color-cream);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold-soft);
+  outline-offset: 3px;
+}
+
+/* O marcador padrão do <details> sai; o sinal de mais/menos é desenhado. */
+summary {
+  list-style: none;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
