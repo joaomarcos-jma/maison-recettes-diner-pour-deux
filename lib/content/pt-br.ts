@@ -32,9 +32,9 @@ export const ptBR = {
 
   problem: {
     label: 'Antes de começar',
-    title: 'Jantar fora ficou caro. E tem hora para acabar.',
+    title: 'Jantar fora ficou caro e tem hora para acabar',
     body: 'A conta de um restaurante para dois pesa, e a mesa precisa ser liberada para o próximo casal. Em casa a noite pode durar o quanto vocês quiserem, mas aí aparecem as dúvidas: o que fazer, por onde começar, o que combina com o quê, e como não passar a noite inteira no fogão.',
-    closing: 'Este ebook responde a essas perguntas, uma receita por vez.',
+    closing: 'O ebook responde a cada uma dessas dúvidas.',
   },
 
   inside: {
@@ -57,11 +57,11 @@ export const ptBR = {
       },
       {
         title: 'O que dá para adiantar',
-        text: 'Para ficar menos no fogão e mais à mesa.',
+        text: 'O que pode ficar pronto antes, para você passar menos tempo no fogão durante o jantar.',
       },
       {
         title: 'O erro mais comum',
-        text: 'E como evitar.',
+        text: 'Cada receita avisa onde costuma dar errado e como evitar.',
       },
       {
         title: 'Na taça',
@@ -91,15 +91,6 @@ export const ptBR = {
         alt: 'Bruschettas de tomate vistas de cima em mesa escura',
       },
       {
-        image: '02-creme-de-abobora',
-        course: 'Entrada',
-        name: 'Creme de abóbora com gengibre',
-        active: '15 min',
-        difficulty: 'Fácil',
-        cost: 'R$ 12 a 20',
-        alt: 'Creme de abóbora servido em tigela, visto de cima',
-      },
-      {
         image: '05-risoto-de-limao',
         course: 'Prato principal',
         name: 'Risoto de limão-siciliano e parmesão',
@@ -107,24 +98,6 @@ export const ptBR = {
         difficulty: 'Média',
         cost: 'R$ 30 a 45',
         alt: 'Risoto de limão-siciliano em prato fundo, visto de cima',
-      },
-      {
-        image: '07-linguine-com-camarao',
-        course: 'Prato principal',
-        name: 'Linguine com camarão, alho e tomate-cereja',
-        active: '25 min',
-        difficulty: 'Média',
-        cost: 'R$ 50 a 80',
-        alt: 'Linguine com camarão e tomate-cereja, visto de cima',
-      },
-      {
-        image: '09-potinhos-de-chocolate',
-        course: 'Sobremesa',
-        name: 'Potinhos de chocolate com flor de sal',
-        active: '10 min',
-        difficulty: 'Fácil',
-        cost: 'R$ 15 a 25',
-        alt: 'Dois potinhos de chocolate com flor de sal, vistos de cima',
       },
       {
         image: '11-torta-rustica-de-maca',
@@ -138,10 +111,13 @@ export const ptBR = {
     ],
     moreLabel: 'E mais',
     more: [
+      'Creme de abóbora com gengibre',
       'Pasta de feijão-branco com alecrim e torradas',
       'Mozarela e azeitonas marinadas',
       'Espaguete com bacon, queijo curado e pimenta-do-reino',
+      'Linguine com camarão, alho e tomate-cereja',
       'Pizza branca de alecrim com presunto cru e rúcula',
+      'Potinhos de chocolate com flor de sal',
       'Creme assado de baunilha com morangos',
       'Granita de café com chantili',
     ],
@@ -210,7 +186,7 @@ export const ptBR = {
       },
     ],
     honest:
-      'Não é um curso de culinária nem um livro de alta gastronomia. São receitas simples, bem explicadas.',
+      'As receitas são simples e bem explicadas. Quem procura um curso de culinária ou alta gastronomia não vai encontrar isso aqui.',
   },
 
   delivery: {
@@ -218,7 +194,7 @@ export const ptBR = {
     steps: [
       {
         title: 'Compra',
-        text: 'Pela Kiwify, em ambiente seguro.',
+        text: 'O pagamento é feito na Kiwify.',
       },
       {
         title: 'Recebe o acesso por e-mail',
@@ -271,7 +247,7 @@ export const ptBR = {
         a: 'Duas. A torta de maçã rende quatro fatias, então sobram duas.',
       },
       {
-        q: 'Tenho alergia ou restrição alimentar. E agora?',
+        q: 'Tenho alergia ou restrição alimentar. O ebook avisa?',
         a: 'Cada receita lista os alergênicos principais, como glúten, leite, ovos e crustáceos. Confira antes de cozinhar.',
       },
       {
@@ -285,7 +261,7 @@ export const ptBR = {
     notices: [
       'Bebida alcoólica é para maiores de 18 anos. Se beber, não dirija.',
       'Os custos são estimativas e variam por cidade e época.',
-      'As imagens são ilustrativas e foram geradas por inteligência artificial; o prato pronto pode ter aparência diferente.',
+      'Imagens ilustrativas, criadas com inteligência artificial.',
     ],
     supportLabel: 'Suporte',
   },

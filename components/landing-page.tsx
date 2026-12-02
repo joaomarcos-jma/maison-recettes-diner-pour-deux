@@ -204,7 +204,7 @@ function Recipes({ content }: { content: Content }) {
       </div>
 
       {/* Fotos de borda a borda, sem margem nem espaço entre elas. */}
-      <ul className="mt-12 grid sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="mt-12 grid md:grid-cols-3">
         {recipes.items.map((recipe) => (
           <li key={recipe.image}>
             <figure className="relative">
@@ -215,7 +215,7 @@ function Recipes({ content }: { content: Content }) {
                 fallback={960}
                 width={1536}
                 height={1024}
-                sizes="(min-width: 1024px) 34vw, (min-width: 640px) 50vw, 100vw"
+                sizes="(min-width: 768px) 34vw, 100vw"
                 className="aspect-[3/2] w-full object-cover"
               />
               <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/60 to-transparent px-5 pt-16 pb-5">
