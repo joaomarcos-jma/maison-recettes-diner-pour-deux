@@ -197,12 +197,12 @@ export const ptBR = {
         text: 'O pagamento é feito na Kiwify.',
       },
       {
-        title: 'Recebe o acesso por e-mail',
-        text: 'Assim que o pagamento é confirmado.',
+        title: 'Recebe um e-mail da Kiwify',
+        text: 'Ele chega quando o pagamento é aprovado e traz o botão “Acessar meu produto”.',
       },
       {
         title: 'Lê onde quiser',
-        text: 'PDF em formato A5, com mais de 40 páginas, que abre no celular, no tablet e no computador. Também dá para imprimir.',
+        text: 'O ebook fica nos seus produtos adquiridos, dentro da Kiwify. É um PDF em formato A5, com mais de 40 páginas, que abre no celular, no tablet e no computador.',
       },
     ],
   },
@@ -224,7 +224,7 @@ export const ptBR = {
     items: [
       {
         q: 'Como recebo o ebook?',
-        a: 'Por e-mail, logo após a confirmação do pagamento. O arquivo é um PDF.',
+        a: 'Quando o pagamento é aprovado, a Kiwify envia um e-mail com o botão “Acessar meu produto”. O ebook, em PDF, fica nos seus produtos adquiridos dentro da plataforma.',
       },
       {
         q: 'Preciso de experiência na cozinha?',

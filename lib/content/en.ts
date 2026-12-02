@@ -201,12 +201,12 @@ export const en: Content = {
         text: 'Payment is handled by Kiwify.',
       },
       {
-        title: 'Get access by email',
-        text: 'As soon as your payment is confirmed.',
+        title: 'Get an email from Kiwify',
+        text: 'It arrives when your payment is approved, with a button to access your product.',
       },
       {
         title: 'Read it anywhere',
-        text: 'An A5 PDF, over 40 pages, that opens on your phone, tablet, or computer. You can also print it.',
+        text: 'The ebook stays in your purchased products on Kiwify. It’s an A5 PDF, over 40 pages, that opens on your phone, tablet, or computer.',
       },
     ],
   },
@@ -228,7 +228,7 @@ export const en: Content = {
     items: [
       {
         q: 'How do I get the ebook?',
-        a: 'By email, right after your payment is confirmed. The file is a PDF.',
+        a: 'When your payment is approved, Kiwify sends you an email with a button to access your product. The ebook, a PDF, stays in your purchased products on the platform.',
       },
       {
         q: 'Do I need cooking experience?',

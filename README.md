@@ -35,4 +35,5 @@ build. Sem a variável, a página não carrega script de terceiros.
 
 ## Deploy
 
-Vercel, com o preset do Next.js. O domínio é `maisonrecettes.com`.
+Vercel, com o preset do Next.js. O endereço final é `www.maisonrecettes.com`; o domínio sem `www` redireciona
+para ele.
