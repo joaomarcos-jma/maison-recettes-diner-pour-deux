@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { fontVariables } from '@/app/fonts';
-import { MetaPixel } from '@/components/meta-pixel';
+import { MetaPixel, MetaPixelNoscript } from '@/components/meta-pixel';
 import { en } from '@/lib/content/en';
 import { site } from '@/lib/site';
 import '@/app/globals.css';
@@ -37,9 +37,12 @@ export default function EnLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang={en.lang} className={fontVariables}>
+      <head>
+        <MetaPixel />
+      </head>
       <body>
         {children}
-        <MetaPixel />
+        <MetaPixelNoscript />
       </body>
     </html>
   );

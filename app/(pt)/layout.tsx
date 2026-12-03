@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { fontVariables } from '@/app/fonts';
-import { MetaPixel } from '@/components/meta-pixel';
+import { MetaPixel, MetaPixelNoscript } from '@/components/meta-pixel';
 import { ptBR } from '@/lib/content/pt-br';
 import { site } from '@/lib/site';
 import '@/app/globals.css';
@@ -29,9 +29,12 @@ export default function PtLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang={ptBR.lang} className={fontVariables}>
+      <head>
+        <MetaPixel />
+      </head>
       <body>
         {children}
-        <MetaPixel />
+        <MetaPixelNoscript />
       </body>
     </html>
   );
