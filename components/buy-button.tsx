@@ -13,20 +13,12 @@ const TONES = {
   forest: 'bg-forest text-cream hover:bg-forest-soft active:bg-forest',
 } as const;
 
-declare global {
-  interface Window {
-    fbq?: (...args: unknown[]) => void;
-  }
-}
-
 /**
- * No clique: avisa o Pixel (`InitiateCheckout`) e leva para o checkout os
- * parâmetros com que a pessoa chegou (`utm_*`, `fbclid`), para a Kiwify e a
- * Meta saberem de qual anúncio veio a venda.
+ * No clique: leva para o checkout os parâmetros com que a pessoa chegou
+ * (`utm_*`, `fbclid`), para a Kiwify e a Meta saberem de qual anúncio veio a
+ * venda. O `InitiateCheckout` não sai daqui: o checkout da Kiwify já dispara.
  */
 function handleClick(event: React.MouseEvent<HTMLAnchorElement>) {
-  window.fbq?.('track', 'InitiateCheckout');
-
   const link = event.currentTarget;
   const url = new URL(link.href);
   new URLSearchParams(window.location.search).forEach((value, key) => {
