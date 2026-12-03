@@ -30,7 +30,7 @@ dos buscadores (`robots` no layout de `app/(en)/en/`).
 
 ## Pixel da Meta
 
-Defina `NEXT_PUBLIC_META_PIXEL_ID` (na Vercel ou em `.env.local`) e refaça o
+Defina `NEXT_META_PIXEL_ID` (na Vercel ou em `.env.local`) e refaça o
 build. Sem a variável, a página não carrega script de terceiros.
 
 ## Deploy

@@ -4,5 +4,5 @@ export const site = {
   url: 'https://www.maisonrecettes.com',
   supportEmail: 'support@maisonrecettes.com',
   /** Vazio = a página sai sem script de terceiros. Ver `.env.example`. */
-  metaPixelId: (process.env.NEXT_PUBLIC_META_PIXEL_ID ?? '').replace(/\D/g, ''),
+  metaPixelId: (process.env.NEXT_META_PIXEL_ID ?? '').replace(/\D/g, ''),
 } as const;
