@@ -254,14 +254,6 @@ export const en: Content = {
         q: 'I have a food allergy or dietary restriction. Does the ebook flag it?',
         a: 'Each recipe lists the main allergens, such as gluten, milk, eggs, and shellfish. Check before you cook.',
       },
-      {
-        q: 'Can I get a refund?',
-        a: 'Yes. The purchase is made through Kiwify, which accepts refund requests up to 7 days after purchase. You can ask through our support email or at reembolso.kiwify.com.br.',
-      },
-      {
-        q: 'Can I read it on my phone?',
-        a: 'Yes, the PDF opens on any device.',
-      },
     ],
   },
 
